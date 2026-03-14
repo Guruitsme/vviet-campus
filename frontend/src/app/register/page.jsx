@@ -43,13 +43,13 @@ export default function RegisterPage() {
           <div className="w-10 h-10 rounded-xl gradient-campus flex items-center justify-center">
             <GraduationCap className="w-5 h-5 text-white" />
           </div>
-          <h1 className="text-xl font-bold text-slate-900">Smart Campus</h1>
+          <h1 className="text-xl font-bold text-slate-900">VVIET Campus</h1>
         </div>
 
         <div className="card">
           <div className="mb-6">
             <h2 className="text-2xl font-display font-bold text-slate-900">Create Account</h2>
-            <p className="text-slate-500 mt-1">Join the Smart Campus platform</p>
+            <p className="text-slate-500 mt-1">Join the VVIET Campus platform</p>
           </div>
 
           {error && (

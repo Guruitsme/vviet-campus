@@ -48,7 +48,7 @@ export default function LoginPage() {
           <div className="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-8 backdrop-blur-sm">
             <GraduationCap className="w-8 h-8 text-white" />
           </div>
-          <h1 className="text-4xl font-display font-bold mb-4">Smart Campus</h1>
+          <h1 className="text-4xl font-display font-bold mb-4">VVIET Campus</h1>
           <p className="text-xl text-white/80 mb-8">Modern college management platform for students, faculty, and administrators.</p>
           <div className="space-y-4">
             {[
@@ -73,7 +73,7 @@ export default function LoginPage() {
             <div className="w-10 h-10 rounded-xl gradient-campus flex items-center justify-center">
               <GraduationCap className="w-5 h-5 text-white" />
             </div>
-            <h1 className="text-xl font-bold text-slate-900">Smart Campus</h1>
+            <h1 className="text-xl font-bold text-slate-900">VVIET Campus</h1>
           </div>
 
           <div className="card">
@@ -159,7 +159,7 @@ export default function LoginPage() {
           </div>
 
           <p className="text-center text-xs text-slate-400 mt-6">
-            New to Smart Campus?{' '}
+            New to VVIET Campus?{' '}
             <a href="/register" className="text-primary-600 font-medium hover:underline">Create account</a>
           </p>
         </div>

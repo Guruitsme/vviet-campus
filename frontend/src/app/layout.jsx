@@ -7,7 +7,7 @@ const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-display', weight:
 const jetbrains = JetBrains_Mono({ subsets: ['latin'], variable: '--font-geist-mono' });
 
 export const metadata = {
-  title: { default: 'Smart Campus', template: '%s | Smart Campus' },
+  title: { default: 'VVIET Campus', template: '%s | VVIET Campus' },
   description: 'Modern college management platform for students, faculty and administrators.',
   icons: { icon: '/favicon.ico' },
 };
