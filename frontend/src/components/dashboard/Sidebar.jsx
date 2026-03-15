@@ -64,8 +64,8 @@ export default function Sidebar({ collapsed, onToggle }) {
       <div className={cn('flex items-center h-16 px-4 border-b border-slate-100', collapsed ? 'justify-center' : 'justify-between')}>
         {!collapsed && (
           <div className="flex items-center gap-2.5">
-            <div className={cn('w-8 h-8 rounded-xl gradient-campus flex items-center justify-center')}>
-              <img src="/logo.png" alt="VVIET" className="w-5 h-5 object-contain" />
+            <div className={cn('w-8 h-8 rounded-xl bg-white flex items-center justify-center p-0.5')}>
+              <img src="/logo.png" alt="VVIET" className="w-7 h-7 object-contain" />
             </div>
             <div>
               <p className="text-sm font-bold text-slate-900 leading-none">VVIET Campus</p>
