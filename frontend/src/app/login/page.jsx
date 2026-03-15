@@ -84,7 +84,7 @@ export default function LoginPage() {
 
           <div className="card">
             <div className="mb-8">
-              <h2 className="text-2xl font-display font-bold text-slate-900">Welcome back</h2>
+              <h2 className="text-2xl font-display font-bold text-slate-900">Welcome to VVIET</h2>
               <p className="text-slate-500 mt-1.5">Sign in to VVIET Campus Portal</p>
             </div>
 
