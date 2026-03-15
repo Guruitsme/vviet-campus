@@ -52,7 +52,10 @@ const limiter = rateLimit({
 
 // Middleware
 app.use(helmet());
-app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:3000', credentials: true }));
+app.use(cors({ 
+  origin: '*',
+  credentials: true 
+}));
 app.use(morgan('combined', { stream: { write: (msg) => logger.info(msg.trim()) } }));
 app.use(limiter);
 app.use(express.json({ limit: '10mb' }));
