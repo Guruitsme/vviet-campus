@@ -65,7 +65,7 @@ export default function Sidebar({ collapsed, onToggle }) {
         {!collapsed && (
           <div className="flex items-center gap-2.5">
             <div className={cn('w-8 h-8 rounded-xl gradient-campus flex items-center justify-center')}>
-              <GraduationCap className="w-4 h-4 text-white" />
+              <img src="/logo.png" alt="VVIET" className="w-5 h-5 object-contain" />
             </div>
             <div>
               <p className="text-sm font-bold text-slate-900 leading-none">VVIET Campus</p>
